@@ -5,3 +5,5 @@ PyMuPDF
 python-pptx
 Pillow
 cairosvg
+weasyprint
+markdown
